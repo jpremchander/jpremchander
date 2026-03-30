@@ -1,81 +1,158 @@
-Hi, I'm Prem Chander Jebsatian
-<h3 align="center">Cloud Architect | DevSecOps Engineer | Cloud Security | FinOps</h3> <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?color=%2300C2FF&size=22&center=true&vCenter=true&width=700&lines=Cloud+Architect;DevSecOps+Engineer;Security+Focused+Engineer;Building+Secure+Scalable+Systems;Threat+Intelligence+Enthusiast" /> </p>
-👨‍💻 Professional Summary
+<h1 align="center">Hi 👋 I'm Prem Chander Jebsatian</h1>
+<h3 align="center">Cloud Architect | DevSecOps Engineer | Cloud Security | FinOps</h3>
 
-Cloud Architect and DevSecOps Engineer with a strong focus on secure-by-design cloud platforms, enterprise DevSecOps transformation, and threat-informed defense engineering.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=%2300C2FF&size=22&center=true&vCenter=true&width=700&lines=Cloud+Architect;DevSecOps+Engineer;Secure+by+Design;Building+Scalable+Cloud+Platforms;Threat+Intelligence+Engineer" />
+</p>
 
-I specialize in building scalable, compliant, and automated cloud environments with embedded security controls, enabling organizations to ship faster without compromising security posture.
+---
 
-🚀 Core Expertise
-☁️ Secure Cloud Architecture (AWS, Azure)
-🔐 DevSecOps & CI/CD Security Engineering
-🛡 Threat Intelligence & Detection Engineering
-📦 Infrastructure as Code (Terraform)
-🔍 Cloud Security & IAM Boundary Design
-💰 FinOps & Cost Optimization
-⚙️ Kubernetes & Container Security
-🧠 Featured Projects
-🔥 Project RADIANT – Threat Intelligence & Detection Lab
-Integrated MISP + Suricata for real-time threat intelligence ingestion and detection
-Built detection pipelines aligned with MITRE ATT&CK framework
-Automated enrichment and alerting workflows
-☁️ Secure AWS Landing Zone (Terraform)
-Designed multi-account architecture with least-privilege IAM
-Implemented environment isolation (dev/prod)
-Embedded security guardrails, logging, and encryption-by-default
-🔐 End-to-End DevSecOps Pipeline
-CI/CD pipeline: Jenkins → Docker → Kubernetes → AWS
-Integrated:
-SAST
-Dependency scanning
-IaC security validation
-Enabled shift-left security practices
-💻 Tech Stack
-☁️ Cloud & Infrastructure
+## 🧠 Professional Summary
+
+Cloud Architect & DevSecOps Engineer specializing in **secure-by-design cloud platforms**, **enterprise DevSecOps**, and **threat-driven defense engineering**.
+
+I build **scalable, automated, and security-first systems** that enable rapid delivery without compromising governance or compliance.
+
+---
+
+## 🏆 Badges & Certifications
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-Architecture-orange?style=for-the-badge&logo=amazonaws"/>
+  <img src="https://img.shields.io/badge/DevSecOps-Engineering-blue?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/Cloud-Security-red?style=for-the-badge&logo=cloudflare"/>
+  <img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes"/>
+  <img src="https://img.shields.io/badge/Terraform-IaC-623CE4?style=for-the-badge&logo=terraform"/>
+</p>
+
+---
+
+## ⚡ Core Expertise
+
+- ☁️ Secure Cloud Architecture (AWS, Azure)  
+- 🔐 DevSecOps & CI/CD Security  
+- 🛡 Threat Intelligence & Detection Engineering  
+- ⚙️ Kubernetes & Container Security  
+- 📦 Infrastructure as Code (Terraform)  
+- 💰 FinOps & Cost Optimization  
+
+---
+
+# 💻 Tech Stack
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & Infrastructure
 <img src="https://skillicons.dev/icons?i=aws,azure,terraform,kubernetes,docker,ansible" />
-💻 Programming & Scripting
-<img src="https://skillicons.dev/icons?i=python,bash" />
-Python
-Bash / Shell Scripting
-JSON | YAML | HCL
-🔐 DevSecOps & CI/CD
-<img src="https://skillicons.dev/icons?i=jenkins,gitlab,githubactions,bitbucket,git" />
-Jenkins
-TeamCity
-Spinnaker
-Argo CD
-GitHub Actions / GitLab CI/CD
-Secure pipeline design (SAST, dependency scanning, IaC validation)
-📊 Observability & Security Tooling
-<img src="https://skillicons.dev/icons?i=prometheus,grafana,datadog" />
-Sensu
-Datadog
-Splunk
-Prometheus
-Grafana
-Postman
-🛡 Cybersecurity & Threat Intelligence
-MISP (Threat Intelligence Platform)
-Suricata (IDS/IPS)
-Microsoft Sentinel (SIEM)
-Vulnerability Management Platforms
-🗄 Databases
+
+### 💻 Programming & Scripting
+- Python  
+- Bash / Shell  
+- JSON, YAML, HCL  
+
+### 🗄 Databases
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis" />
-📈 Architecture Focus Areas
-Secure multi-account cloud environments
-Zero Trust & identity-first security models
-Policy-as-Code & governance automation
-Detection engineering & telemetry pipelines
-Kubernetes runtime security & compliance
-📊 GitHub Analytics
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=jpremchander&show_icons=true&theme=github_dark&hide_border=true" height="165"/> <img src="https://streak-stats.demolab.com?user=jpremchander&theme=github-dark&hide_border=true" height="165"/> </p>
-🤝 Let’s Collaborate
 
-I’m open to:
+</td>
 
-Cloud security architecture reviews
-DevSecOps transformations
-Detection engineering initiatives
-Security automation projects
-🌐 Connect With Me
-<p align="left"> <a href="https://www.linkedin.com/in/premchanderjebastian/" target="blank"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="mailto:yeahitsprem@gmail.com"> <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white"/> </a> </p>
+<td width="50%" valign="top">
+
+### 🔐 DevSecOps & CI/CD
+- Jenkins, TeamCity  
+- Spinnaker, Argo CD  
+- GitHub Actions, GitLab CI/CD  
+- Secure pipelines (SAST, IaC scanning)
+
+### 📊 Observability
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,datadog" />
+- Sensu, Splunk  
+
+### 🛡 Cybersecurity
+- MISP  
+- Suricata  
+- Microsoft Sentinel  
+- Vulnerability Management  
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🚀 Featured Projects
+
+### 🔥 Project RADIANT
+Threat Intelligence & Detection Engineering Lab  
+- MISP + Suricata integration  
+- MITRE ATT&CK aligned detections  
+- Automated enrichment pipelines  
+
+---
+
+### ☁️ Secure AWS Landing Zone
+- Multi-account architecture  
+- Least-privilege IAM  
+- Terraform-based deployments  
+- Built-in guardrails & logging  
+
+---
+
+### 🔐 DevSecOps Pipeline
+- Jenkins → Docker → Kubernetes → AWS  
+- Integrated SAST, dependency scanning  
+- Shift-left security implementation  
+
+---
+
+# 📊 GitHub Metrics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jpremchander&show_icons=true&theme=github_dark&hide_border=true" height="150"/>
+  <img src="https://streak-stats.demolab.com?user=jpremchander&theme=github-dark&hide_border=true" height="150"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jpremchander&theme=github-dark&hide_border=true"/>
+</p>
+
+---
+
+# 🧭 Architecture Focus
+
+- Zero Trust & identity-first security  
+- Policy-as-Code & governance automation  
+- Detection engineering pipelines  
+- Kubernetes runtime protection  
+- Enterprise cloud landing zones  
+
+---
+
+# 🤝 Let’s Collaborate
+
+- Cloud security architecture  
+- DevSecOps transformation  
+- Threat detection engineering  
+- Security automation  
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/premchanderjebastian/" target="blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:yeahitsprem@gmail.com">
+<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
+
+---
+
+# 💡 Philosophy
+
+> Security should enable innovation — not block it.  
+> Build systems that are **secure by design, scalable by default, and automated end-to-end**.
