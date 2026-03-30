@@ -54,13 +54,6 @@
 
 ---
 
-## ⚡ Philosophy
-
-> Strong cloud security architecture isn’t about adding more tools —  
-> it’s about reducing attack surface through intelligent design decisions made before deployment.
-
----
-
 # 🌐 Connect With Me
 
 <p align="left">
@@ -120,5 +113,4 @@
 ---
 
 <p align="center">
-  🚀 Building secure systems by design, not by patchwork.
-</p>
+ </p>
