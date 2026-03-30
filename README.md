@@ -151,8 +151,3 @@ Threat Intelligence & Detection Engineering Lab
 </p>
 
 ---
-
-# 💡 Philosophy
-
-> Security should enable innovation — not block it.  
-> Build systems that are **secure by design, scalable by default, and automated end-to-end**.
